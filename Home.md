@@ -3,4 +3,4 @@
 
 ### 通过application-{profile}.properties来区分开发、测试、生产环境,比如
 application-dev.properties、application-test.properties、application-prod.properties
-####java -jar xxx.jar --spring.profiles.active=test|dev|prod 启动不同的环境配置
+java -jar xxx.jar --spring.profiles.active=test|dev|prod 启动不同的环境配置
